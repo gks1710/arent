@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leadership Team | A.R. Enterprises</title>
+    <!-- Tailwind CSS for Modern Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .leadership-hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1606857521015-7f9fcf423740?q=80&w=1170&auto=format&fit=crop') no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .page-heading {
+            color: #fff;
+            text-shadow: 0 3px 20px rgba(0,0,0,.4);
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            letter-spacing: -0.04em;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-black tracking-tight text-slate-900">A.R. <span class="text-sky-600">ENTERPRISES</span></span>
+                <span class="text-[10px] tracking-widest text-slate-500 uppercase font-semibold">The Complete Construction Solution</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                <a href="index.html" class="hover:text-sky-600 transition">Home</a>
+                <a href="about.html" class="hover:text-sky-600 transition">About Us</a>
+                <a href="strength.html" class="hover:text-sky-600 transition">Our Strengths</a>
+                <a href="products.html" class="hover:text-sky-600 transition">Products</a>
+                <a href="leadership.html" class="hover:text-sky-600 transition">Leadership</a>
+                <a href="contact.html" class="hover:text-sky-600 transition">Contact</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-slate-700 text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <a href="contact.html" class="hidden sm:inline-flex bg-sky-600 text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-sky-700 transition shadow-sm text-sm">
+                Get a Quote
+            </a>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg">
+            <div class="flex flex-col p-4">
+                <a href="index.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Home</a>
+                <a href="about.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">About Us</a>
+                <a href="strength.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Our Strengths</a>
+                <a href="products.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Products</a>
+                <a href="leadership.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Leadership</a>
+                <a href="contact.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Contact</a>
+                <a href="contact.html"
+                class="mt-4 bg-sky-600 text-white text-center py-3 rounded-lg font-semibold hover:bg-sky-700 transition">
+                    Get a Quote
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- INNER PAGE HERO -->
+    <header class="leadership-hero-bg py-20 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="bg-sky-600/30 text-amber-400 border border-sky-500/30 text-xs uppercase tracking-widest font-bold px-3 py-1.5 rounded-full inline-block mb-4">
+                Corporate Governance
+            </span>
+            <h1 class="page-heading text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">
+                The Minds Steering Our Ship
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                Combining decades of heavy industrial supply experience with advanced technical engineering strategies.
+            </p>
+        </div>
+    </header>
+
+    <!-- EXECUTIVE PROFILES BOARD -->
+    <section id="executive-board" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="space-y-16 max-w-5xl mx-auto">
+                
+                <!-- Profile 1: Mr. Rajesh Modi -->
+                <div class="grid md:grid-cols-12 gap-8 items-center bg-slate-50 border border-slate-100 p-8 rounded-2xl">
+                    <div class="md:col-span-4 text-center">
+                        <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 flex items-center justify-center text-slate-400 text-5xl border-4 border-white shadow-sm">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Mr. Rajesh Modi</h3>
+                        <p class="text-xs font-semibold text-sky-600 uppercase tracking-wider mt-1">Founder & Director</p>
+                        <p class="text-[10px] font-mono text-slate-400 mt-2 bg-slate-200/60 px-2 py-1 rounded inline-block">B.E. Mechanical (HONS.), HMSC, IISLA</p>
+                    </div>
+                    <div class="md:col-span-8 border-t md:border-t-0 md:border-l border-slate-200 pt-6 md:pt-0 md:pl-8">
+                        <span class="text-amber-500 text-2xl block mb-2"><i class="fa-solid fa-quote-left"></i></span>
+                        <p class="text-sm sm:text-base text-slate-600 italic leading-relaxed mb-4">
+                            "Founded in 2003, we prioritize structural material authenticity and seamless timely delivery above all else. Building long-term infrastructure requires materials that never compromise on raw chemistry limits."
+                        </p>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            With comprehensive engineering credentials, Mr. Rajesh Modi oversees primary macro Procurement operations and maintains strategic direct liaisons across heavy integrated steel manufacturing sectors.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Profile 2: Mr. Ashish Modi -->
+                <div class="grid md:grid-cols-12 gap-8 items-center bg-slate-50 border border-slate-100 p-8 rounded-2xl">
+                    <div class="md:col-span-4 text-center">
+                        <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 flex items-center justify-center text-slate-400 text-5xl border-4 border-white shadow-sm">
+                            <i class="fa-solid fa-user-tie"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Mr. Ashish Modi</h3>
+                        <p class="text-xs font-semibold text-sky-600 uppercase tracking-wider mt-1">Founder & Director</p>
+                        <p class="text-[10px] font-mono text-slate-400 mt-2 bg-slate-200/60 px-2 py-1 rounded inline-block">B.Sc., LLB, DBM</p>
+                    </div>
+                    <div class="md:col-span-8 border-t md:border-t-0 md:border-l border-slate-200 pt-6 md:pt-0 md:pl-8">
+                        <span class="text-amber-500 text-2xl block mb-2"><i class="fa-solid fa-quote-left"></i></span>
+                        <p class="text-sm sm:text-base text-slate-600 italic leading-relaxed mb-4">
+                            "Our collective devotion towards quality and absolute customer happiness remains unshakeable. Transparent billing structures and fully legal weight compliance frameworks form our identity."
+                        </p>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Leveraging deep legal, administrative, and strategic business management backgrounds, Mr. Ashish Modi anchors corporate compliance networks, tax systems, and cross-state logistical freight governance.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Profile 3: Mr. Gyanesh Modi -->
+                <div class="grid md:grid-cols-12 gap-8 items-center bg-slate-50 border border-slate-100 p-8 rounded-2xl">
+                    <div class="md:col-span-4 text-center">
+                        <div class="w-32 h-32 bg-slate-200 rounded-full mx-auto mb-4 flex items-center justify-center text-slate-400 text-5xl border-4 border-white shadow-sm">
+                            <i class="fa-solid fa-user-gear"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-slate-900">Mr. Gyanesh Modi</h3>
+                        <p class="text-xs font-semibold text-sky-600 uppercase tracking-wider mt-1">Director — New Generation</p>
+                        <p class="text-[10px] font-mono text-slate-400 mt-2 bg-slate-200/60 px-2 py-1 rounded inline-block">B.E. Manufacturing Eng. (BITS Pilani)</p>
+                    </div>
+                    <div class="md:col-span-8 border-t md:border-t-0 md:border-l border-slate-200 pt-6 md:pt-0 md:pl-8">
+                        <span class="text-amber-500 text-2xl block mb-2"><i class="fa-solid fa-quote-left"></i></span>
+                        <p class="text-sm sm:text-base text-slate-600 italic leading-relaxed mb-4">
+                            "Infusing new engineering innovations to scale operations up and redefine industry standards. Digital tracking and advanced yard layout algorithms are drastically dropping loading lead times."
+                        </p>
+                        <p class="text-xs text-slate-500 leading-relaxed">
+                            Representing tech-driven progression, Mr. Gyanesh brings systems design principles from BITS Pilani into warehouse management, optimizing multi-site logistics and driving digitized inventory allocations.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP ETHOS / GOVERNANCE -->
+    <section id="governance" class="py-16 bg-slate-50 border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <div class="max-w-2xl mx-auto mb-10">
+                <h3 class="text-2xl font-black text-slate-900 tracking-tight">Our Operational Philosophy</h3>
+                <p class="text-xs sm:text-sm text-slate-500 mt-2">The management systems keeping our supply chains error-free.</p>
+            </div>
+            
+            <div class="grid sm:grid-cols-3 gap-6 max-w-4xl mx-auto text-left">
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <h4 class="font-bold text-slate-900 text-sm mb-2"><i class="fa-solid fa-gavel text-sky-600 mr-2"></i> Zero-Compromise Policy</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">Every stock yard operation is carefully cross-checked directly under director mandate to rule out materials blending or grade contamination issues.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <h4 class="font-bold text-slate-900 text-sm mb-2"><i class="fa-solid fa-hourglass-half text-sky-600 mr-2"></i> 24-Hour Lead Window</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">System-wide routing frameworks configured by executive heads promise that client procurement demands hit logistics dispatch tracks instantly.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <h4 class="font-bold text-slate-900 text-sm mb-2"><i class="fa-solid fa-users-gear text-sky-600 mr-2"></i> Employee Welfare First</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed">We believe safe, well-guided yard workforces generate the zero-accident environments needed to maintain elite scale execution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT SECTION -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="text-white font-bold text-xl mb-4">A.R. Enterprises</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6">
+                        An elite network infrastructure supply chain provider spanning major stocking yards and branches. Aiming to remain India's No.1 trusted distribution destination.
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <p><i class="fa-solid fa-phone text-sky-400 mr-2"></i> +91 9425532551 / 7747000333</p>
+                        <p><i class="fa-solid fa-envelope text-sky-400 mr-2"></i> sales@arenterprisescg.com</p>
+                        <p><i class="fa-solid fa-globe text-sky-400 mr-2"></i> arenterprisescg.com</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Raipur (Corporate Office)</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">A/10 Maul Shree Vihar, VIP Road, Raipur, Chhattisgarh - 492006</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Korba Office</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Plot No. 2, Indira Commercial Complex, T.P. Nagar, Korba, C.G. - 495678</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Bhopal Branch</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">11 Meel, Bypass Road, Near Bharat Petrol Pump, Raisen Road, Bhopal - 462022</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Raigarh Stockyard</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Infront of Nalwa Plant, Beside Indian Petrol Pump, Traimal, Raigarh, C.G. - 496001</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Gondia Branch</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Property No. 30/1051/D, Goyal Chowk, Ganj Bazar Line, Maharashtra - 441601</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Bilaspur Location</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">KH. NO. 563, Near Durga Mandir Gali, Tifra Industrial Area, Bilaspur, C.G. - 495223</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            &copy; 2026 A.R. Enterprises. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- MOBILE NAVIGATION TOGGLE LOGIC -->
+    <script>
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileBtn.querySelector('i');
+
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,583 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A.R. Enterprises | The Complete Construction Solution</title>
+    <!-- Tailwind CSS for Modern Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.75), rgba(15, 23, 42, 0.9)), url('https://images.unsplash.com/photo-1591955506264-3f5a6834570a?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D') no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+
+        .hero-heading{
+            color:#fff;
+            text-shadow:0 3px 20px rgba(0,0,0,.4);
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            letter-spacing: -0.04em;
+            line-height: 0.95;
+        }
+
+        .gradient-text {
+            background: linear-gradient(90deg, #38bdf8, #0ea5e9, #0dfff6, #38bdf8);
+            background-size: 300% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: gradientFlow 5s linear infinite;
+            text-shadow: 0 0 8px rgba(255, 255, 255, 0.15), 0 0 18px rgb(0 0 0 / 25%), 0 0 30px rgba(56, 189, 248, 0.15);
+        }
+
+        @keyframes gradientFlow {
+            0% {
+                background-position: 0% center;
+            }
+            100% {
+                background-position: 300% center;
+            }
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-black tracking-tight text-slate-900">A.R. <span class="text-sky-600">ENTERPRISES</span></span>
+                <span class="text-[10px] tracking-widest text-slate-500 uppercase font-semibold">The Complete Construction Solution</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                <a href="index.html" class="hover:text-sky-600 transition">Home</a>
+                <a href="about.html" class="hover:text-sky-600 transition">About Us</a>
+                <a href="strength.html" class="hover:text-sky-600 transition">Our Strengths</a>
+                <a href="products.html" class="hover:text-sky-600 transition">Products</a>
+                <a href="leadership.html" class="hover:text-sky-600 transition">Leadership</a>
+                <a href="contact.html" class="hover:text-sky-600 transition">Contact</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-slate-700 text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <a href="contact.html" class="hidden sm:inline-flex bg-sky-600 text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-sky-700 transition shadow-sm text-sm">
+                Get a Quote
+            </a>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg">
+            <div class="flex flex-col p-4">
+                <a href="index.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Home</a>
+                <a href="about.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">About Us</a>
+                <a href="strength.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Our Strengths</a>
+                <a href="products.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Products</a>
+                <a href="leadership.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Leadership</a>
+                <a href="contact.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Contact</a>
+                <a href="contact.html"
+                class="mt-4 bg-sky-600 text-white text-center py-3 rounded-lg font-semibold hover:bg-sky-700 transition">
+                    Get a Quote
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home" class="hero-bg min-h-[85vh] flex items-center text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
+            <div class="max-w-3xl">
+                <span class="bg-sky-600/30 text-amber-400 border border-sky-500/30 text-xs uppercase tracking-widest font-bold px-3 py-1.5 rounded-full inline-block mb-6">
+                    Established 2003 • 22+ Years of Excellence
+                </span>
+                <!-- <h1 class="text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                    ENSURING QUALITY & ON-TIME DELIVERY FOR YOUR DREAMS
+                </h1> -->
+                
+                <h1 class="hero-heading text-4xl sm:text-6xl font-extrabold tracking-tight mb-6 leading-tight">
+                    ENSURING
+                    <span class="gradient-text">QUALITY</span>
+                    & <br>
+                    <span class="gradient-text">ON-TIME DELIVERY</span>
+                    FOR <br> YOUR DREAMS
+                </h1>
+                <p class="text-lg sm:text-xl text-slate-300 mb-10 leading-relaxed">
+                    We turn your vision of the perfect destination into reality. Providing premium raw materials, punctual supply networks, and unmatched competitive pricing for both industrial and retail segments.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#products" class="bg-sky-600 hover:bg-sky-700 text-white px-8 py-4 rounded-lg font-bold transition shadow-lg shadow-sky-600/20">
+                        Explore Products
+                    </a>
+                    <a href="#about" class="bg-white/10 hover:bg-white/15 text-white border border-white/20 px-8 py-4 rounded-lg font-bold transition backdrop-blur">
+                        Our Legacy
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- STATS ACCORDION BAR -->
+    <section class="bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-6 text-center divide-x-0 md:divide-x divide-slate-100">
+                <div><p class="text-3xl font-extrabold text-sky-600">14+</p><p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Premium Brands</p></div>
+                <div><p class="text-3xl font-extrabold text-sky-600">100+</p><p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Expert Employees</p></div>
+                <div><p class="text-3xl font-extrabold text-sky-600">1040+</p><p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Retail Counters</p></div>
+                <div><p class="text-3xl font-extrabold text-sky-600">5+</p><p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Office Locations</p></div>
+                <div><p class="text-3xl font-extrabold text-sky-600">100+</p><p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">Cities Delivered</p></div>
+                <div><p class="text-3xl font-extrabold text-sky-600">15+</p><p class="text-xs font-semibold text-slate-500 uppercase tracking-wider mt-1">States Supplied</p></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-xs font-bold text-sky-600 uppercase tracking-widest mb-3">About Our Company</h2>
+                    <p class="text-3xl sm:text-4xl font-extrabold text-slate-900 mb-6 tracking-tight">Delivering Quality Infrastructure Materials Since 2003</p>
+                    <p class="text-slate-600 leading-relaxed mb-6">
+                        Established by Rajesh & Ashish Modi, A.R. Enterprises offers a diverse array of premium building essentials like Cement, TMT, Steel, Sheets, Pipes, and Paints. With stocking yards across Raipur, Raigarh, Bhopal, Korba, and Gondia, we ensure timely supply and reliable service to our customers.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="flex items-start gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-100 flex items-center justify-center text-sky-600"><i class="fa-solid fa-check text-sm"></i></span>
+                            <div><h4 class="font-bold text-slate-900">Seamless Supply Chain</h4><p class="text-sm text-slate-600">Comprehensive transportation and material stocking networks offering convenient home-delivery choices.</p></div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <span class="flex-shrink-0 w-8 h-8 rounded-full bg-sky-100 flex items-center justify-center text-sky-600"><i class="fa-solid fa-check text-sm"></i></span>
+                            <div><h4 class="font-bold text-slate-900">Brand Exclusivity & Loyalty</h4><p class="text-sm text-slate-600">Maintaining highly trusted, exclusive corporate partnerships across every core sector segment.</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="w-12 h-12 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-eye"></i></div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Our Vision</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">To emerge as a prominent nationwide leader by delivering pristine quality products, honoring delivery schedules tightly, and ensuring stakeholder profitability.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-xl mb-4"><i class="fa-solid fa-bullseye"></i></div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Our Mission</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed">Build everlasting connections with consumers, pairing ethical marketing with elite products at cost-competitive rates while improving operational efficiency.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CORE STRENGTHS -->
+    <section id="strengths" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-xs font-bold text-sky-600 uppercase tracking-widest mb-3">Why Partner With Us</h2>
+            <p class="text-3xl font-extrabold text-slate-900 mb-12 tracking-tight">The Pillars of Our Strength</p>
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+                <div class="p-6 bg-slate-50 rounded-xl text-center"><i class="fa-solid fa-scale-balanced text-3xl text-sky-600 mb-4"></i><h4 class="font-bold text-slate-900 text-sm">Ethics & Values</h4></div>
+                <div class="p-6 bg-slate-50 rounded-xl text-center"><i class="fa-solid fa-smile-beam text-3xl text-sky-600 mb-4"></i><h4 class="font-bold text-slate-900 text-sm">Customer Satisfaction</h4></div>
+                <div class="p-6 bg-slate-50 rounded-xl text-center"><i class="fa-solid fa-users-gear text-3xl text-sky-600 mb-4"></i><h4 class="font-bold text-slate-900 text-sm">Teamwork & Synergy</h4></div>
+                <div class="p-6 bg-slate-50 rounded-xl text-center"><i class="fa-solid fa-boxes-stacked text-3xl text-sky-600 mb-4"></i><h4 class="font-bold text-slate-900 text-sm">Rich Product Portfolio</h4></div>
+                <div class="p-6 bg-slate-50 rounded-xl text-center"><i class="fa-solid fa-truck-fast text-3xl text-sky-600 mb-4"></i><h4 class="font-bold text-slate-900 text-sm">Robust Distribution</h4></div>
+            </div>
+            <div class="mt-8 inline-block bg-slate-50 px-6 py-3 rounded-xl border border-slate-100 text-sm text-slate-500 font-medium">
+                <i class="fa-solid fa-award text-amber-500 mr-2"></i> ISO 9001-2008 Accredited Company with Genuine Quality Assurance Certifications.
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT PORTFOLIO SECTION -->
+    <section id="products" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-sky-600 uppercase tracking-widest mb-3">Our Core Offerings</h2>
+                <p class="text-3xl font-extrabold text-slate-900 mb-4 tracking-tight">Premium Materials For Every Structure</p>
+                <p class="text-slate-600">We proudly serve as authorized partners, stockists, and distribution giants for India's leading industrial building brands.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Primary TMT Rebars -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 flex flex-col justify-between p-8">
+                    <div>
+                        <div class="text-xs uppercase font-bold tracking-wider text-sky-600 mb-2">Authorized Distributor</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Premium TMT Rebars</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">Supplying premium quality TMT rebars from trusted brands like <strong>SAIL TMT, JSW Neosteel, and Rungta Steel</strong>.</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500 flex justify-between">
+                        <span>High Tensile</span><span>Earthquake Resilient</span>
+                    </div>
+                </div>
+
+                <!-- Raipur TMT Rebars -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 flex flex-col justify-between p-8">
+                    <div>
+                        <div class="text-xs uppercase font-bold tracking-wider text-sky-600 mb-2">Authorized Distributor</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Raipur ISI TMT Rebars</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">Reliable ISI-certified reinforcement bars from Raipur's leading mills: <strong>Ishwar, Dwarka, Sagar, Nandan,Varaj, Maurvi, Concrete, Gajapati, Swadeshi, Nirmaan, Bheem, Ac Turbo amd many more...
+                        </strong>.</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500 flex justify-between">
+                        <span>ISI Certified</span><span>Corrosion Resistant</span>
+                    </div>
+                </div>
+
+
+                <!-- Raigarh TMT Rebars -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 flex flex-col justify-between p-8">
+                    <div>
+                        <div class="text-xs uppercase font-bold tracking-wider text-sky-600 mb-2">Authorized Distributor</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Raigarh ISI TMT Rebars</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">High-performance commercial-grade structural steel from Raigarh's core hubs: <strong>
+                        NR, Shrishti, Agroha, Shubh Gold, BS Group, Yug, BarBarik, Maruti, Sky and many more...</strong>.</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500 flex justify-between">
+                        <span>High Ductility</span><span>Commercial Grade</span>
+                    </div>
+                </div>
+
+                <!-- Ultratech Cement -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 flex flex-col justify-between p-8">
+                    <div>
+                        <div class="text-xs uppercase font-bold tracking-wider text-sky-600 mb-2">Authorized Stockist</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">UltraTech</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">Providing UltraTech OPC and PPC cement along with tile adhesives, ready plasters, and other building solutions.</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500 flex justify-between">
+                        <span>OPC / PPC Grades</span><span>Dry-Mix Solutions</span>
+                    </div>
+                </div>
+                
+                <!--RMC -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 flex flex-col justify-between p-8">
+                    <div>
+                        <div class="text-xs uppercase font-bold tracking-wider text-sky-600 mb-2">In-House Producer</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Ready-Mix Concrete (RMC)</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">Operating 3 fully-computerized Ready-Mix Concrete (RMC) plants in Korba, ensuring highly precise mix proportions and swift on-site deployment.</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500 flex justify-between">
+                        <span>Computerized Batching</span><span>3 In-House Plants</span>
+                    </div>
+                </div>
+
+                <!-- Waterproofing & Chemicals -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 flex flex-col justify-between p-8">
+                    <div>
+                        <div class="text-xs uppercase font-bold tracking-wider text-sky-600 mb-2">C&F Agent & Distributor</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Sika Construction Chemicals</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">Offering waterproofing solutions, concrete admixtures, floor sealants, protective coatings, and construction chemicals.</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500 flex justify-between">
+                        <span>Waterproofing</span><span>Structural Adhesives</span>
+                    </div>
+                </div>
+
+                <!-- Pipes & Fittings -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 flex flex-col justify-between p-8">
+                    <div>
+                        <div class="text-xs uppercase font-bold tracking-wider text-sky-600 mb-2">Strategic Dealer</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Finolex Pipes</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">Supplying PVC-U, CPVC, and SWR pipes along with quality plumbing fittings for residential and commercial projects.</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500 flex justify-between">
+                        <span>Watertight Joints</span><span>Plumbing & Utilities</span>
+                    </div>
+                </div>
+
+                <!-- Paints & Finishes -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 flex flex-col justify-between p-8">
+                    <div>
+                        <div class="text-xs uppercase font-bold tracking-wider text-sky-600 mb-2">Network Partner</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Berger Paints Portfolio</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">Providing interior and exterior paints, emulsions, wall finishes, and protective coating solutions.</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-4 text-xs font-semibold text-slate-500 flex justify-between">
+                        <span>Paints & Putty</span><span>Industrial Finishes</span>
+                    </div>
+                </div>
+
+                <!-- In-House AR Gold Brand -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-slate-100 flex flex-col justify-between p-8 border-l-4 border-l-sky-500">
+                    <div>
+                        <div class="text-xs uppercase font-bold tracking-wider text-sky-600 mb-2">Our Proprietary Range</div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">AR Gold Materials</h3>
+                        <p class="text-sm text-slate-600 leading-relaxed mb-6">Our in-house product range includes Tile Adhesives, Gold Putty, Lime Wash, Shuttering Plywood, and Cover Blocks.</p>
+                    </div>
+                    <div class="border-t border-slate-100 pt-4 text-xs font-semibold text-sky-600 flex justify-between">
+                        <span>Premium Quality</span><span>Factory Prices</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Logo Section-->
+            <style>
+                @keyframes smoothMarquee {
+                    0% { transform: translateX(0); }
+                    100% { transform: translateX(-50%); }
+                }
+                .animate-seamless-marquee {
+                    display: flex;
+                    width: max-content;
+                    animation: smoothMarquee 20s linear infinite;
+                }
+                /* Pauses the floating animation when a user hovers over a logo */
+                .animate-seamless-marquee:hover {
+                    animation-play-state: paused;
+                }
+            </style>
+
+            <div class="relative w-full overflow-hidden py-6 mt-16">
+                <div class="absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-slate-50 to-transparent z-10 pointer-events-none"></div>
+                <div class="absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-slate-50 to-transparent z-10 pointer-events-none"></div>
+
+                <div class="animate-seamless-marquee gap-6">
+                    
+                    <div class="flex gap-6 items-center shrink-0">
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SAIL" alt="SAIL Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=JSW" alt="JSW Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=RUNGTA" alt="Rungta Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=ULTRATECH" alt="UltraTech Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SIKA" alt="Sika Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=FINOLEX" alt="Finolex Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=BERGER" alt="Berger Logo" class="h-full w-full object-contain">
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-6 items-center shrink-0" aria-hidden="true">
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SAIL" alt="SAIL Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=JSW" alt="JSW Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=RUNGTA" alt="Rungta Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=ULTRATECH" alt="UltraTech Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SIKA" alt="Sika Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=FINOLEX" alt="Finolex Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=BERGER" alt="Berger Logo" class="h-full w-full object-contain">
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6 items-center shrink-0" aria-hidden="true">
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SAIL" alt="SAIL Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=JSW" alt="JSW Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=RUNGTA" alt="Rungta Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=ULTRATECH" alt="UltraTech Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SIKA" alt="Sika Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=FINOLEX" alt="Finolex Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=BERGER" alt="Berger Logo" class="h-full w-full object-contain">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- RECENT ACHIEVEMENTS HALL OF FAME -->
+    <section class="py-16 bg-slate-900 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-xs font-bold text-sky-400 uppercase tracking-widest mb-2">Decorated Excellence</h2>
+            <h3 class="text-3xl font-extrabold mb-10">Our Milestones & Industry Recognition</h3>
+            <div class="grid sm:grid-cols-3 gap-8 text-left max-w-5xl mx-auto">
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
+                    <span class="text-amber-400 text-xl mb-2 block"><i class="fa-solid fa-trophy"></i></span>
+                    <h4 class="font-bold mb-1 text-slate-100">Top 10 Distributors Award</h4>
+                    <p class="text-xs text-slate-400">Honored by Industry Outlook consecutively in 2023 & 2024 for outstanding performance in the Iron & Steel Sector.</p>
+                </div>
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
+                    <span class="text-amber-400 text-xl mb-2 block"><i class="fa-solid fa-medal"></i></span>
+                    <h4 class="font-bold mb-1 text-slate-100">Best Citizen of India Gold Medal</h4>
+                    <p class="text-xs text-slate-400">Awarded to Co-founder Mr. Rajesh Modi by GEPRU in Chennai (2024) for excellence in individual achievements and national growth.</p>
+                </div>
+                <div class="bg-slate-800/50 p-6 rounded-xl border border-slate-700/50">
+                    <span class="text-amber-400 text-xl mb-2 block"><i class="fa-solid fa-ribbon"></i></span>
+                    <h4 class="font-bold mb-1 text-slate-100">India 5000 Best MSME Award</h4>
+                    <p class="text-xs text-slate-400">Recognized for premier contribution to client satisfaction and consistent quality supply benchmarks across multiple states.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP TEAM SECTION -->
+    <section id="leadership" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-sky-600 uppercase tracking-widest mb-3">Our Leadership</h2>
+                <p class="text-3xl font-extrabold text-slate-900 tracking-tight">The Minds Steering Our Ship</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Rajesh Modi -->
+                <div class="bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
+                    <div class="w-24 h-24 bg-slate-200 rounded-full mx-auto mb-4 flex items-center justify-center text-slate-400 text-3xl"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900">Mr. Rajesh Modi</h3>
+                    <p class="text-xs font-semibold text-sky-600 uppercase tracking-wider mb-3">Founder & Director</p>
+                    <p class="text-[11px] text-slate-400 mb-4">B.E. Mechanical (HONS.), HMSC, IISLA Member</p>
+                    <p class="text-xs text-slate-600 italic">"Founded in 2003, we prioritize structural material authenticity and seamless timely delivery above all else."</p>
+                </div>
+
+                <!-- Ashish Modi -->
+                <div class="bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
+                    <div class="w-24 h-24 bg-slate-200 rounded-full mx-auto mb-4 flex items-center justify-center text-slate-400 text-3xl"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900">Mr. Ashish Modi</h3>
+                    <p class="text-xs font-semibold text-sky-600 uppercase tracking-wider mb-3">Founder & Director</p>
+                    <p class="text-[11px] text-slate-400 mb-4">B.Sc., LLB, DBM</p>
+                    <p class="text-xs text-slate-600 italic">"Our collective devotion towards quality and absolute customer happiness remains unshakeable."</p>
+                </div>
+
+                <!-- Gyanesh Modi -->
+                <div class="bg-slate-50 rounded-2xl p-6 text-center border border-slate-100">
+                    <div class="w-24 h-24 bg-slate-200 rounded-full mx-auto mb-4 flex items-center justify-center text-slate-400 text-3xl"><i class="fa-solid fa-user-tie"></i></div>
+                    <h3 class="text-xl font-bold text-slate-900">Mr. Gyanesh Modi</h3>
+                    <p class="text-xs font-semibold text-sky-600 uppercase tracking-wider mb-3">Director — New Generation</p>
+                    <p class="text-[11px] text-slate-400 mb-4">B.E. Manufacturing Eng. (BITS Pilani)</p>
+                    <p class="text-xs text-slate-600 italic">"Infusing new engineering innovations to scale operations up and redefine industry standards."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="quote-form" class="py-16 bg-sky-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-3xl font-extrabold mb-4">Ready to start building?</h2>
+                    <p class="text-sky-100 mb-8 leading-relaxed">Fill out the form with your material requirements, and our sales team will get back to you with a competitive quote within 24 hours.</p>
+                    <div class="space-y-4">
+                        <p class="flex items-center text-sky-50"><i class="fa-solid fa-phone w-6 text-xl"></i> +91 9425532551</p>
+                        <p class="flex items-center text-sky-50"><i class="fa-solid fa-envelope w-6 text-xl"></i> sales@arenterprisescg.com</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl p-8 text-slate-800 shadow-xl">
+                    <form action="#" method="POST" class="space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-xs font-bold text-slate-500 mb-1">Full Name</label>
+                                <input type="text" class="w-full border border-slate-200 rounded-lg px-4 py-2 focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" placeholder="Pratik Sharma">
+                            </div>
+                            <div>
+                                <label class="block text-xs font-bold text-slate-500 mb-1">Phone Number</label>
+                                <input type="tel" class="w-full border border-slate-200 rounded-lg px-4 py-2 focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" placeholder="+91 00000 00000">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-slate-500 mb-1">Material Requirements</label>
+                            <textarea rows="3" class="w-full border border-slate-200 rounded-lg px-4 py-2 focus:outline-none focus:border-sky-500 focus:ring-1 focus:ring-sky-500" placeholder="E.g., 500 bags of UltraTech cement, 10 tons of TMT rebars..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-slate-900 text-white font-bold py-3 rounded-lg hover:bg-slate-800 transition">Submit Request</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT SECTION -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="text-white font-bold text-xl mb-4">A.R. Enterprises</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6">
+                        An elite network infrastructure supply chain provider spanning major stocking yards and branches. Aiming to remain India's No.1 trusted distribution destination.
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <p><i class="fa-solid fa-phone text-sky-400 mr-2"></i> +91 9425532551 / 7747000333</p>
+                        <p><i class="fa-solid fa-envelope text-sky-400 mr-2"></i> sales@arenterprisescg.com</p>
+                        <p><i class="fa-solid fa-globe text-sky-400 mr-2"></i> arenterprisescg.com</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Raipur (Corporate Office)</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">A/10 Maul Shree Vihar, VIP Road, Raipur, Chhattisgarh - 492006</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Korba Office</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Plot No. 2, Indira Commercial Complex, T.P. Nagar, Korba, C.G. - 495678</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Bhopal Branch</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">11 Meel, Bypass Road, Near Bharat Petrol Pump, Raisen Road, Bhopal - 462022</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Raigarh Stockyard</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Infront of Nalwa Plant, Beside Indian Petrol Pump, Traimal, Raigarh, C.G. - 496001</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Gondia Branch</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Property No. 30/1051/D, Goyal Chowk, Ganj Bazar Line, Maharashtra - 441601</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Bilaspur Location</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">KH. NO. 563, Near Durga Mandir Gali, Tifra Industrial Area, Bilaspur, C.G. - 495223</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            &copy; 2026 A.R. Enterprises. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+
+            mobileMenu.classList.toggle('hidden');
+
+            const icon = mobileBtn.querySelector('i');
+
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        });
+
+
+    </script>
+</body>
+</html>

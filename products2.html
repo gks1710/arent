@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | A.R. Enterprises</title>
+    <!-- Tailwind CSS for Modern Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .products-hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1170&auto=format&fit=crop') no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .page-heading {
+            color: #fff;
+            text-shadow: 0 3px 20px rgba(0,0,0,.4);
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            letter-spacing: -0.04em;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-black tracking-tight text-slate-900">A.R. <span class="text-sky-600">ENTERPRISES</span></span>
+                <span class="text-[10px] tracking-widest text-slate-500 uppercase font-semibold">The Complete Construction Solution</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                <a href="index.html#home" class="hover:text-sky-600 transition">Home</a>
+                <a href="#tmt-bars" class="hover:text-sky-600 transition">TMT Bars</a>
+                <a href="#cement" class="hover:text-sky-600 transition">Cement & RMC</a>
+                <a href="#structural" class="hover:text-sky-600 transition">Structural Steel</a>
+                <a href="#chemicals" class="hover:text-sky-600 transition">Construction Chemicals</a>
+                <a href="#contact" class="hover:text-sky-600 transition">Contact</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-slate-700 text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <a href="index.html#contact" class="hidden sm:inline-flex bg-sky-600 text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-sky-700 transition shadow-sm text-sm">
+                Get a Quote
+            </a>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg">
+            <div class="flex flex-col p-4">
+                <a href="index.html#home" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Home</a>
+                <a href="#tmt-bars" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">TMT Bars</a>
+                <a href="#cement" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Cement & RMC</a>
+                <a href="#structural" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Structural Steel</a>
+                <a href="#chemicals" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Construction Chemicals</a>
+                <a href="#contact" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Contact</a>
+                <a href="index.html#contact" class="mt-4 bg-sky-600 text-white text-center py-3 rounded-lg font-semibold hover:bg-sky-700 transition">
+                    Get a Quote
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- INNER PAGE HERO -->
+    <header class="products-hero-bg py-20 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <span class="bg-sky-600/30 text-amber-400 border border-sky-500/30 text-xs uppercase tracking-widest font-bold px-3 py-1.5 rounded-full inline-block mb-4">
+                Industrial Core Catalog
+            </span>
+            <h1 class="page-heading text-4xl sm:text-5xl font-extrabold tracking-tight mb-4">
+                Premium Infrastructure Materials
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                Direct authorized sourcing pipelines providing maximum structural grade consistency for institutional projects.
+            </p>
+        </div>
+    </header>
+
+    <!-- SECTION 1: TMT REBARS -->
+    <section id="tmt-bars" class="py-16 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-10">
+                <h2 class="text-2xl font-black text-slate-900 tracking-tight">High-Yield TMT Thermo-Mechanically Treated Bars</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">Sourced through elite primary routes and premium local mills across Chhattisgarh manufacturing zones.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Primary Brands -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-sky-600 uppercase bg-sky-100 px-2.5 py-1 rounded-md inline-block mb-3">Primary Grade Channels</span>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Primary TMT Steel</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-6">Direct procurement paths for elite-tier mega infrastructure architectures requiring exact seismic verification benchmarks.</p>
+                        <div class="grid grid-cols-2 gap-3 text-xs mb-6">
+                            <div class="bg-white p-3 rounded-lg border border-slate-200/60 font-semibold text-slate-700 flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-500"></i> SAIL TMT
+                            </div>
+                            <div class="bg-white p-3 rounded-lg border border-slate-200/60 font-semibold text-slate-700 flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-500"></i> JINDAL PANTHER
+                            </div>
+                            <div class="bg-white p-3 rounded-lg border border-slate-200/60 font-semibold text-slate-700 flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-500"></i> VIZAG STEEL
+                            </div>
+                            <div class="bg-white p-3 rounded-lg border border-slate-200/60 font-semibold text-slate-700 flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-emerald-500"></i> JSW NEO
+                            </div>
+                        </div>
+                    </div>
+                    <a href="index.html#contact" class="w-full text-center bg-slate-900 text-white text-xs font-bold py-3 rounded-xl hover:bg-slate-800 transition">Inquire Corporate Pricing</a>
+                </div>
+
+                <!-- Local ISI Regional Supply -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-amber-600 uppercase bg-amber-100 px-2.5 py-1 rounded-md inline-block mb-3">Raipur & Raigarh Mills</span>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Local ISI Approved TMT</h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-6">Cost-optimised commercial grade bundles manufactured in regional industrial hubs matching premium structural constraints.</p>
+                        <div class="grid grid-cols-2 gap-3 text-xs mb-6">
+                            <div class="bg-white p-3 rounded-lg border border-slate-200/60 font-semibold text-slate-700 flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-amber-500"></i> Real Isat TMT
+                            </div>
+                            <div class="bg-white p-3 rounded-lg border border-slate-200/60 font-semibold text-slate-700 flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-amber-500"></i> Speed TMT
+                            </div>
+                            <div class="bg-white p-3 rounded-lg border border-slate-200/60 font-semibold text-slate-700 flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-amber-500"></i> Sarda TMT
+                            </div>
+                            <div class="bg-white p-3 rounded-lg border border-slate-200/60 font-semibold text-slate-700 flex items-center gap-2">
+                                <i class="fa-solid fa-circle-check text-amber-500"></i> Regional ISI Brands
+                            </div>
+                        </div>
+                    </div>
+                    <a href="index.html#contact" class="w-full text-center bg-slate-900 text-white text-xs font-bold py-3 rounded-xl hover:bg-slate-800 transition">Get Competitive Yard Quote</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: CEMENT & READY MIX CONCRETE -->
+    <section id="cement" class="py-16 bg-slate-50 border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-10">
+                <h2 class="text-2xl font-black text-slate-900 tracking-tight">Institutional Cements & Ready Mix Concrete (RMC)</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">High strength binders alongside specialized structural grade batching concrete plants.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <!-- Premium OPC/PPC Bagged Cement -->
+                <div class="bg-white rounded-xl p-5 border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-sky-50 text-sky-600 text-lg flex items-center justify-center mb-4"><i class="fa-solid fa-cubes"></i></div>
+                        <h3 class="font-bold text-slate-900 mb-2">UltraTech Cement</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-4">Official authorized supply node for UltraTech OPC 53, PPC, and specialized weather-proof mixtures directly from plant channels.</p>
+                    </div>
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block border-t pt-3 mt-2">Ready Stock Bulks Available</span>
+                </div>
+
+                <!-- Strategic In-House RMC Batching -->
+                <div class="bg-white rounded-xl p-5 border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-600 text-lg flex items-center justify-center mb-4"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                        <h3 class="font-bold text-slate-900 mb-2">Ready Mix Concrete (RMC)</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-4">Operating 3 fully computerized batching RMC plants based out of Korba to pour accurate customized strength grades from M10 to M50.</p>
+                    </div>
+                    <span class="text-[10px] font-bold text-emerald-600 uppercase tracking-wider block border-t pt-3 mt-2"><i class="fa-solid fa-circle text-[6px] mr-1 align-middle"></i> Active Plant Hubs (Korba)</span>
+                </div>
+
+                <!-- Multi-Brand Cement Sourcing -->
+                <div class="bg-white rounded-xl p-5 border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-10 h-10 rounded-lg bg-amber-50 text-amber-600 text-lg flex items-center justify-center mb-4"><i class="fa-solid fa-industry"></i></div>
+                        <h3 class="font-bold text-slate-900 mb-2">Allied Cement Channels</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-4">Flexible procurement spanning Ambuja, ACC, Lafarge, and Nuvoco networks to align closely with specific enterprise contractor guidelines.</p>
+                    </div>
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-wider block border-t pt-3 mt-2">Direct Rail/Road Rake Dispatches</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: STRUCTURAL STEEL SECTION -->
+    <section id="structural" class="py-16 bg-white border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-10">
+                <h2 class="text-2xl font-black text-slate-900 tracking-tight">Heavy Structural Profiles & Sections</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">High tensile industrial beams, channels, and angles tailored to factory shed and warehouse frameworks.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- MS Beams -->
+                <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <h4 class="font-bold text-slate-900 text-base mb-1">MS Beams & Joists</h4>
+                    <p class="text-xs text-slate-500 mb-4">Heavy-load bearing structural configurations perfect for multi-tier industrial frames.</p>
+                    <span class="text-[11px] font-mono text-sky-600 bg-sky-50 px-2 py-1 rounded">ISMB / Heavy Grades</span>
+                </div>
+                <!-- MS Channels -->
+                <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <h4 class="font-bold text-slate-900 text-base mb-1">MS Channels</h4>
+                    <p class="text-xs text-slate-500 mb-4">Precision dimensioned channels for stable warehouse purlins, sheds, and heavy gating frames.</p>
+                    <span class="text-[11px] font-mono text-sky-600 bg-sky-50 px-2 py-1 rounded">ISMC Standard Profiles</span>
+                </div>
+                <!-- MS Angles -->
+                <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <h4 class="font-bold text-slate-900 text-base mb-1">MS Equal Angles</h4>
+                    <p class="text-xs text-slate-500 mb-4">High structural rigidity sections perfectly suited for transmission towers and trusses.</p>
+                    <span class="text-[11px] font-mono text-sky-600 bg-sky-50 px-2 py-1 rounded">ISA Dimensions</span>
+                </div>
+                <!-- Plates & Sheets -->
+                <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <h4 class="font-bold text-slate-900 text-base mb-1">MS Plates & Sheets</h4>
+                    <p class="text-xs text-slate-500 mb-4">Hot-rolled structural plates with variable custom width parameters for base elements.</p>
+                    <span class="text-[11px] font-mono text-sky-600 bg-sky-50 px-2 py-1 rounded">HR / CR Heavy Stock</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: CONSTRUCTION CHEMICALS -->
+    <section id="chemicals" class="py-16 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-10">
+                <h2 class="text-2xl font-black text-slate-900 tracking-tight">Specialized Construction Chemicals & Sealants</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">High-grade waterproofing systems, epoxy modifiers, and structural concrete curing compounds.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Dr. Fixit Authorized Retail / Bulk -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="text-sky-600 text-2xl mb-3"><i class="fa-solid fa-droplet-slash"></i></div>
+                    <h4 class="font-bold text-slate-900 text-lg mb-1">Dr. Fixit Solutions</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed mb-4">Complete liquid waterproofing agents, LW+ compounds, and crack-repair resins for multi-story basement settings.</p>
+                    <span class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider block border-t pt-2">Bulk Containers Available</span>
+                </div>
+
+                <!-- Fosroc Solutions -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="text-sky-600 text-2xl mb-3"><i class="fa-solid fa-flask"></i></div>
+                    <h4 class="font-bold text-slate-900 text-lg mb-1">Fosroc Infrastructure Line</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed mb-4">High performance concrete admixtures, plasticizers, and structural non-shrink grouting material configurations.</p>
+                    <span class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider block border-t pt-2">Industrial Certification Met</span>
+                </div>
+
+                <!-- Sika Compounds -->
+                <div class="bg-white p-6 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="text-sky-600 text-2xl mb-3"><i class="fa-solid fa-shield"></i></div>
+                    <h4 class="font-bold text-slate-900 text-lg mb-1">Sika Bonding Systems</h4>
+                    <p class="text-xs text-slate-500 leading-relaxed mb-4">Premium fast-setting structural polyurethane dynamic sealants and polymer-modified protective mortars.</p>
+                    <span class="text-[10px] text-slate-400 font-semibold uppercase tracking-wider block border-t pt-2">Authorized Distribution Channel</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER / CONTACT SECTION -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="text-white font-bold text-xl mb-4">A.R. Enterprises</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6">
+                        An elite network infrastructure supply chain provider spanning major stocking yards and branches. Aiming to remain India's No.1 trusted distribution destination.
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <p><i class="fa-solid fa-phone text-sky-400 mr-2"></i> +91 9425532551 / 7747000333</p>
+                        <p><i class="fa-solid fa-envelope text-sky-400 mr-2"></i> sales@arenterprisescg.com</p>
+                        <p><i class="fa-solid fa-globe text-sky-400 mr-2"></i> arenterprisescg.com</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Raipur (Corporate Office)</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">A/10 Maul Shree Vihar, VIP Road, Raipur, Chhattisgarh - 492006</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Korba Office</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Plot No. 2, Indira Commercial Complex, T.P. Nagar, Korba, C.G. - 495678</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Bhopal Branch</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">11 Meel, Bypass Road, Near Bharat Petrol Pump, Raisen Road, Bhopal - 462022</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Raigarh Stockyard</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Infront of Nalwa Plant, Beside Indian Petrol Pump, Traimal, Raigarh, C.G. - 496001</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Gondia Branch</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Property No. 30/1051/D, Goyal Chowk, Ganj Bazar Line, Maharashtra - 441601</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Bilaspur Location</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">KH. NO. 563, Near Durga Mandir Gali, Tifra Industrial Area, Bilaspur, C.G. - 495223</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            &copy; 2026 A.R. Enterprises. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- MOBILE NAVIGATION TOGGLE LOGIC -->
+    <script>
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileBtn.querySelector('i');
+
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        });
+    </script>
+</body>
+</html>

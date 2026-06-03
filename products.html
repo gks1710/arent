@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Products | A.R. Enterprises</title>
+    <!-- Tailwind CSS for Modern Styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@700;800;900&display=swap" rel="stylesheet">
+    <style>
+        html { scroll-behavior: smooth; }
+        .products-hero-bg {
+            background: linear-gradient(rgba(15, 23, 42, 0.85), rgba(15, 23, 42, 0.95)), url('https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=1170&auto=format&fit=crop') no-repeat;
+            background-size: cover;
+            background-position: center;
+        }
+        .page-heading {
+            color: #fff;
+            text-shadow: 0 3px 20px rgba(0,0,0,.4);
+            font-family: 'Outfit', sans-serif;
+            font-weight: 900;
+            letter-spacing: -0.04em;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans">
+
+    <!-- NAVIGATION BAR -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur shadow-sm border-b border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex justify-between items-center">
+            <div class="flex flex-col">
+                <span class="text-2xl font-black tracking-tight text-slate-900">A.R. <span class="text-sky-600">ENTERPRISES</span></span>
+                <span class="text-[10px] tracking-widest text-slate-500 uppercase font-semibold">The Complete Construction Solution</span>
+            </div>
+            <div class="hidden md:flex space-x-8 font-medium text-slate-600">
+                <a href="index.html" class="hover:text-sky-600 transition">Home</a>
+                <a href="about.html" class="hover:text-sky-600 transition">About Us</a>
+                <a href="strength.html" class="hover:text-sky-600 transition">Our Strengths</a>
+                <a href="products.html" class="hover:text-sky-600 transition">Products</a>
+                <a href="leadership.html" class="hover:text-sky-600 transition">Leadership</a>
+                <a href="contact.html" class="hover:text-sky-600 transition">Contact</a>
+            </div>
+            <button id="mobile-menu-btn" class="md:hidden text-slate-700 text-2xl">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            <a href="contact.html" class="hidden sm:inline-flex bg-sky-600 text-white px-5 py-2.5 rounded-lg font-semibold hover:bg-sky-700 transition shadow-sm text-sm">
+                Get a Quote
+            </a>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 shadow-lg">
+            <div class="flex flex-col p-4">
+                <a href="index.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Home</a>
+                <a href="about.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">About Us</a>
+                <a href="strength.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Our Strengths</a>
+                <a href="products.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Products</a>
+                <a href="leadership.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Leadership</a>
+                <a href="contact.html" class="py-3 px-3 rounded-lg hover:bg-sky-50 hover:text-sky-600 transition">Contact</a>
+                <a href="contact.html"
+                class="mt-4 bg-sky-600 text-white text-center py-3 rounded-lg font-semibold hover:bg-sky-700 transition">
+                    Get a Quote
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- INNER PAGE HERO -->
+    <header class="products-hero-bg py-24 text-white text-center">
+        <div class="max-w-4xl mx-auto px-4">
+            <span class="bg-sky-600/30 text-amber-400 border border-sky-500/30 text-xs uppercase tracking-widest font-bold px-4 py-2 rounded-full inline-block mb-4">
+                Building Materials Portfolio
+            </span>
+            <h1 class="page-heading text-4xl sm:text-5xl font-black tracking-tight mb-4">
+                Trusted Construction Solutions
+            </h1>
+            <p class="text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
+                Authorized distributor, stockist, and manufacturing partner for verified structural grade materials.
+            </p>
+        </div>
+    </header>
+
+    <!-- SECTION 1: TMT REBARS -->
+    <section id="tmt-bars" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-12">
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight">TMT Rebars</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">Direct sourcing from primary routes and regional manufacturing hubs across Chhattisgarh.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-8">
+                <!-- Primary TMT -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <span class="text-xs font-bold text-sky-600 uppercase bg-sky-100/70 px-2.5 py-1 rounded-md inline-block mb-4">Primary Grade Channels</span>
+                        <h3 class="text-xl font-bold text-slate-900 mb-4">Primary TMT</h3>
+                        <ul class="space-y-3 text-sm text-slate-700">
+                            <li class="flex items-center gap-2 font-semibold"><i class="fa-solid fa-circle-check text-sky-600"></i> SAIL TMT</li>
+                            <li class="flex items-center gap-2 font-semibold"><i class="fa-solid fa-circle-check text-sky-600"></i> JSW Neosteel</li>
+                            <li class="flex items-center gap-2 font-semibold"><i class="fa-solid fa-circle-check text-sky-600"></i> Rungta Steel</li>
+                        </ul>
+                    </div>
+                    <span class="text-[10px] font-mono text-slate-400 mt-8 pt-4 border-t border-slate-200 block">Institutional Grade Materials</span>
+                </div>
+
+                <!-- Raipur ISI TMT -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <span class="text-xs font-bold text-amber-600 uppercase bg-amber-100/70 px-2.5 py-1 rounded-md inline-block mb-4">Raipur Mills</span>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Raipur ISI Approved</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-4">High-availability commercial scale solutions meeting mandatory ISI compliance benchmarks:</p>
+                        <div class="flex flex-wrap gap-1.5">
+                            <!-- Wrapped inline for neat presentation -->
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Ishwar</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Dwarka</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Sagar</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Nandan</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Varaj</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Maurvi</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Concrete</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Gajapati</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Swadeshi</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Nirmaan</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Bheem</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">AC Turbo</span>
+                        </div>
+                    </div>
+                    <span class="text-[10px] font-mono text-slate-400 mt-6 pt-4 border-t border-slate-200 block">Optimized Supply Networks</span>
+                </div>
+
+                <!-- Raigarh ISI TMT -->
+                <div class="bg-slate-50 rounded-2xl p-6 border border-slate-100 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <span class="text-xs font-bold text-emerald-600 uppercase bg-emerald-100/70 px-2.5 py-1 rounded-md inline-block mb-4">Raigarh Hub</span>
+                        <h3 class="text-xl font-bold text-slate-900 mb-3">Raigarh ISI Approved</h3>
+                        <p class="text-xs text-slate-500 leading-relaxed mb-4">Direct rolling access from key industrial sectors for high tensile building structures:</p>
+                        <div class="flex flex-wrap gap-1.5">
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">NR TMT</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Shrishti</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Agroha</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Shubh Gold</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">BS Group</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Yug</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Barbarik</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Maruti</span>
+                            <span class="bg-white border border-slate-200 text-[11px] font-medium text-slate-700 px-2 py-1 rounded">Sky</span>
+                        </div>
+                    </div>
+                    <span class="text-[10px] font-mono text-slate-400 mt-6 pt-4 border-t border-slate-200 block">Direct Rake Dispatch Available</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: CEMENT & READY MIX CONCRETE -->
+    <section id="cement" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-12">
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight">UltraTech & RMC</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">Authorized supply pipelines and advanced technological commercial concrete mixes.</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-sky-50 text-sky-600 text-xl rounded-xl flex items-center justify-center mb-4"><i class="fa-solid fa-cubes"></i></div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">UltraTech Cement & Building Materials</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Official high-volume stocking lines including premium OPC 53, PPC, and specialized institutional grade building solution mixes.</p>
+                    </div>
+                    <span class="text-[10px] font-bold text-slate-400 uppercase tracking-widest block border-t pt-4 mt-6">Ready Heavy Inventory Stocked</span>
+                </div>
+
+                <div class="bg-white rounded-2xl p-6 border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 bg-emerald-50 text-emerald-600 text-xl rounded-xl flex items-center justify-center mb-4"><i class="fa-solid fa-truck-monster"></i></div>
+                        <h3 class="text-xl font-bold text-slate-900 mb-2">Ready Mix Concrete (RMC)</h3>
+                        <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">Operating 3 modern, fully automated, computerized batching RMC production plants based in Korba to dispatch precision structural strengths.</p>
+                    </div>
+                    <span class="text-[10px] font-bold text-emerald-600 uppercase tracking-widest block border-t pt-4 mt-6"><i class="fa-solid fa-circle text-[6px] mr-1 align-middle"></i> 3 Plants Active (Korba)</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: SIKA CONSTRUCTION CHEMICALS -->
+    <section id="sika" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-12">
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight">Sika Construction Chemicals</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">High-performance chemicals ensuring extreme bonding, protection, and curing properties.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-6">
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 flex items-start gap-4">
+                    <span class="text-sky-600 text-xl mt-1"><i class="fa-solid fa-droplet-slash"></i></span>
+                    <div>
+                        <h4 class="font-bold text-slate-900 mb-1">Waterproofing Solutions</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Advanced structural liquid protective coatings and membranes for basement structures and slabs.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 flex items-start gap-4">
+                    <span class="text-sky-600 text-xl mt-1"><i class="fa-solid fa-flask"></i></span>
+                    <div>
+                        <h4 class="font-bold text-slate-900 mb-1">Concrete Admixtures</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">High-range water reducers, plasticizers, and accelerator configurations for engineered site pours.</p>
+                    </div>
+                </div>
+                <div class="bg-slate-50 p-6 rounded-xl border border-slate-100 flex items-start gap-4">
+                    <span class="text-sky-600 text-xl mt-1"><i class="fa-solid fa-shield-halved"></i></span>
+                    <div>
+                        <h4 class="font-bold text-slate-900 mb-1">Protective Coatings & Adhesives</h4>
+                        <p class="text-xs text-slate-500 leading-relaxed">Heavy-duty structural polymer-modified patching mortars and polyurethane joint sealants.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 4: FINOLEX PIPES -->
+    <section id="finolex" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-12">
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight">Finolex Pipes</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">Premium fluid management and plumbing networks constructed for high operational lifespans.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-5 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="text-slate-400 font-bold text-xs mb-2">01 / PLUMBING</div>
+                    <h4 class="font-bold text-slate-900 text-base mb-1">PVC-U Pipes</h4>
+                    <p class="text-xs text-slate-500">High-rigidity structural pipelines ideal for cold water distribution setups.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="text-slate-400 font-bold text-xs mb-2">02 / HOT & COLD</div>
+                    <h4 class="font-bold text-slate-900 text-base mb-1">CPVC Pipes</h4>
+                    <p class="text-xs text-slate-500">Premium temperature-resistant designs built for domestic and industrial supply channels.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="text-slate-400 font-bold text-xs mb-2">03 / DRAINAGE</div>
+                    <h4 class="font-bold text-slate-900 text-base mb-1">SWR Pipes</h4>
+                    <p class="text-xs text-slate-500">Specialized Soil, Waste, and Rainwater systems ensuring zero-leakage configurations.</p>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200/60 shadow-sm">
+                    <div class="text-slate-400 font-bold text-xs mb-2">04 / CONNECTIONS</div>
+                    <h4 class="font-bold text-slate-900 text-base mb-1">Pipe Fittings</h4>
+                    <p class="text-xs text-slate-500">Precision dimensioned couplers, elbows, and joints for high structural integrity.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 5: BERGER PAINTS -->
+    <section id="berger" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-12">
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight">Berger Paints</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">High-performance surface protection treatments and architectural aesthetic finishes.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <h4 class="font-bold text-slate-900 text-base mb-1 flex items-center gap-2"><i class="fa-solid fa-paint-roller text-sky-600 text-sm"></i> Interior Paints</h4>
+                    <p class="text-xs text-slate-500">Premium smooth formulations providing maximum wall surface coverage and stain resistance capabilities.</p>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <h4 class="font-bold text-slate-900 text-base mb-1 flex items-center gap-2"><i class="fa-solid fa-cloud-sun text-sky-600 text-sm"></i> Exterior Paints</h4>
+                    <p class="text-xs text-slate-500">Weatherproof compositions engineered to safeguard architectures from intense UV radiation and monsoon rains.</p>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <h4 class="font-bold text-slate-900 text-base mb-1 flex items-center gap-2"><i class="fa-solid fa-brush text-sky-600 text-sm"></i> Wall Finishes</h4>
+                    <p class="text-xs text-slate-500">Specialized technical sealants and smooth undercoat putties to facilitate flawless paint applications.</p>
+                </div>
+                <div class="bg-slate-50 p-5 rounded-xl border border-slate-100">
+                    <h4 class="font-bold text-slate-900 text-base mb-1 flex items-center gap-2"><i class="fa-solid fa-shield text-sky-600 text-sm"></i> Protective Coatings</h4>
+                    <p class="text-xs text-slate-500">Heavy duty structural anti-corrosive primer configurations optimized for industrial frameworks.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 6: AR GOLD PRODUCTS -->
+    <section id="argold" class="py-20 bg-slate-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="border-l-4 border-sky-600 pl-4 mb-12">
+                <h2 class="text-3xl font-black text-slate-900 tracking-tight">AR Gold Products</h2>
+                <p class="text-xs sm:text-sm text-slate-500 mt-1">Our proprietary, manufacturing-grade product lineup built to exacting structural tolerances.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-4">
+                <div class="bg-white p-5 rounded-xl border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[10px] uppercase font-mono font-bold text-amber-500">Premium Polymer</span>
+                        <h4 class="font-bold text-slate-900 text-sm mt-1 mb-2">Tile Adhesives</h4>
+                        <p class="text-xs text-slate-500">High-bond strength mixtures resisting slippage under heavy industrial flooring loads.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[10px] uppercase font-mono font-bold text-amber-500">Surface Prep</span>
+                        <h4 class="font-bold text-slate-900 text-sm mt-1 mb-2">Gold Putty</h4>
+                        <p class="text-xs text-slate-500">Ultra-white, water-resistant wall base layers for flawless exterior finish results.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[10px] uppercase font-mono font-bold text-amber-500">Traditional</span>
+                        <h4 class="font-bold text-slate-900 text-sm mt-1 mb-2">Lime Wash</h4>
+                        <p class="text-xs text-slate-500">Optimized protective traditional compositions offering natural atmospheric barrier capabilities.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[10px] uppercase font-mono font-bold text-amber-500">Molding Core</span>
+                        <h4 class="font-bold text-slate-900 text-sm mt-1 mb-2">Shuttering Plywood</h4>
+                        <p class="text-xs text-slate-500">Multi-layered high-density sheets capable of withstanding repetitive concrete casting stresses.</p>
+                    </div>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200/60 shadow-sm flex flex-col justify-between">
+                    <div>
+                        <span class="text-[10px] uppercase font-mono font-bold text-amber-500">Precision Spacers</span>
+                        <h4 class="font-bold text-slate-900 text-sm mt-1 mb-2">Cover Blocks</h4>
+                        <p class="text-xs text-slate-500">Heavy structural spacing units ensuring exact steel reinforcement depth positions inside molds.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="productsImages" class="py-0 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Logo Section-->
+            <style>
+                @keyframes smoothMarquee {
+                    0% { transform: translateX(0); }
+                    100% { transform: translateX(-50%); }
+                }
+                .animate-seamless-marquee {
+                    display: flex;
+                    width: max-content;
+                    animation: smoothMarquee 20s linear infinite;
+                }
+                /* Pauses the floating animation when a user hovers over a logo */
+                .animate-seamless-marquee:hover {
+                    animation-play-state: paused;
+                }
+            </style>
+
+            <div class="relative w-full overflow-hidden py-6 mt-16">
+                <div class="absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-white to-transparent z-10 pointer-events-none"></div>
+                <div class="absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-white to-transparent z-10 pointer-events-none"></div>
+
+                <div class="animate-seamless-marquee gap-6">
+                    
+                    <div class="flex gap-6 items-center shrink-0">
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SAIL" alt="SAIL Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=JSW" alt="JSW Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=RUNGTA" alt="Rungta Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=ULTRATECH" alt="UltraTech Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SIKA" alt="Sika Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=FINOLEX" alt="Finolex Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=BERGER" alt="Berger Logo" class="h-full w-full object-contain">
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-6 items-center shrink-0" aria-hidden="true">
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SAIL" alt="SAIL Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=JSW" alt="JSW Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=RUNGTA" alt="Rungta Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=ULTRATECH" alt="UltraTech Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SIKA" alt="Sika Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=FINOLEX" alt="Finolex Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=BERGER" alt="Berger Logo" class="h-full w-full object-contain">
+                        </div>
+                    </div>
+
+                    <div class="flex gap-6 items-center shrink-0" aria-hidden="true">
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SAIL" alt="SAIL Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=JSW" alt="JSW Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=RUNGTA" alt="Rungta Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=ULTRATECH" alt="UltraTech Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=SIKA" alt="Sika Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=FINOLEX" alt="Finolex Logo" class="h-full w-full object-contain">
+                        </div>
+                        <div class="h-10 w-28 border border-amber-500/30 bg-white p-0 rounded-lg flex items-center justify-center overflow-hidden">
+                            <img src="https://placehold.co/150x50/FFF/B45309?text=BERGER" alt="Berger Logo" class="h-full w-full object-contain">
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- MULTI-LOCATION FOOTER Layout -->
+    <footer id="contact" class="bg-slate-900 text-slate-300 pt-16 pb-8 border-t border-slate-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-12">
+            <div class="grid lg:grid-cols-3 gap-12">
+                <div>
+                    <h3 class="text-white font-bold text-xl mb-4">A.R. Enterprises</h3>
+                    <p class="text-sm text-slate-400 leading-relaxed mb-6">
+                        An elite network infrastructure supply chain provider spanning major stocking yards and branches. Aiming to remain India's No.1 trusted distribution destination.
+                    </p>
+                    <div class="space-y-2 text-sm">
+                        <p><i class="fa-solid fa-phone text-sky-400 mr-2"></i> +91 9425532551 / 7747000333</p>
+                        <p><i class="fa-solid fa-envelope text-sky-400 mr-2"></i> sales@arenterprisescg.com</p>
+                        <p><i class="fa-solid fa-globe text-sky-400 mr-2"></i> arenterprisescg.com</p>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-2 grid sm:grid-cols-2 md:grid-cols-3 gap-6">
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Raipur (Corporate Office)</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">A/10 Maul Shree Vihar, VIP Road, Raipur, Chhattisgarh - 492006</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Korba Office</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Plot No. 2, Indira Commercial Complex, T.P. Nagar, Korba, C.G. - 495678</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Bhopal Branch</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">11 Meel, Bypass Road, Near Bharat Petrol Pump, Raisen Road, Bhopal - 462022</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Raigarh Stockyard</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Infront of Nalwa Plant, Beside Indian Petrol Pump, Traimal, Raigarh, C.G. - 496001</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Gondia Branch</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">Property No. 30/1051/D, Goyal Chowk, Ganj Bazar Line, Maharashtra - 441601</p>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-semibold text-sm uppercase tracking-wider mb-3">Bilaspur Location</h4>
+                        <p class="text-xs text-slate-400 leading-relaxed">KH. NO. 563, Near Durga Mandir Gali, Tifra Industrial Area, Bilaspur, C.G. - 495223</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 border-t border-slate-800 text-center text-xs text-slate-500">
+            &copy; 2026 A.R. Enterprises. All Rights Reserved.
+        </div>
+    </footer>
+
+    <!-- MOBILE NAVIGATION TOGGLE LOGIC -->
+    <script>
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = mobileBtn.querySelector('i');
+
+            if (mobileMenu.classList.contains('hidden')) {
+                icon.classList.remove('fa-xmark');
+                icon.classList.add('fa-bars');
+            } else {
+                icon.classList.remove('fa-bars');
+                icon.classList.add('fa-xmark');
+            }
+        });
+    </script>
+</body>
+</html>
